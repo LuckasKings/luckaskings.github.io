@@ -73,6 +73,7 @@ window.PORTFOLIO_DATA = {
       inspectBtn: "Inspect Deep Case Study",
       liveBtn: "Live Streamlit App",
       repoBtn: "GitHub Repo",
+      expandHint: "Click to expand",
       modalTabs: {
         overview: "Overview & Impact",
         architecture: "Architecture",
@@ -91,6 +92,8 @@ window.PORTFOLIO_DATA = {
         accent: "cyan",
         title: "Conecte SUS",
         subtitle: "National SIH/SUS Lakehouse, Epidemiology & Hospital Clinical AI",
+        previewGif: "./assets/preview-conecte-sus.gif",
+        previewLabel: "LIVE DASHBOARD PREVIEW",
         repoUrl: "https://github.com/LuckasKings/conecte_sus",
         liveUrl: "https://contecte-sus-lucasleodata.streamlit.app/",
         heroStats: [
@@ -154,6 +157,8 @@ window.PORTFOLIO_DATA = {
         accent: "magenta",
         title: "Study-a-thon 2026",
         subtitle: "The Blind Spot in the SUS Cardiac Budget: RWE & Pharmacoeconomics",
+        previewGif: "./assets/preview-studyathon.gif",
+        previewLabel: "LIVE DASHBOARD PREVIEW",
         repoUrl: "https://github.com/LuckasKings/studyathon_2026",
         liveUrl: "https://studyathon-2026-coracao-gauderio.streamlit.app/",
         heroStats: [
@@ -374,6 +379,7 @@ window.PORTFOLIO_DATA = {
       inspectBtn: "Abrir Estudo de Caso",
       liveBtn: "App Streamlit ao Vivo",
       repoBtn: "Repositório GitHub",
+      expandHint: "Clique para ampliar",
       modalTabs: {
         overview: "Visão Geral & Impacto",
         architecture: "Arquitetura",
@@ -392,6 +398,8 @@ window.PORTFOLIO_DATA = {
         accent: "cyan",
         title: "Conecte SUS",
         subtitle: "Lakehouse Nacional SIH/SUS, Epidemiologia & IA Clínica Hospitalar",
+        previewGif: "./assets/preview-conecte-sus.gif",
+        previewLabel: "PRÉVIA DO DASHBOARD",
         repoUrl: "https://github.com/LuckasKings/conecte_sus",
         liveUrl: "https://contecte-sus-lucasleodata.streamlit.app/",
         heroStats: [
@@ -455,6 +463,8 @@ window.PORTFOLIO_DATA = {
         accent: "magenta",
         title: "Study-a-thon 2026",
         subtitle: "O Ponto Cego no Orçamento Cardíaco do SUS: RWE & Farmacoeconomia",
+        previewGif: "./assets/preview-studyathon.gif",
+        previewLabel: "PRÉVIA DO DASHBOARD",
         repoUrl: "https://github.com/LuckasKings/studyathon_2026",
         liveUrl: "https://studyathon-2026-coracao-gauderio.streamlit.app/",
         heroStats: [

@@ -351,6 +351,12 @@
         </div>
         <h3 class="proj-title">${esc(p.title)}</h3>
         <p class="proj-sub">${esc(p.subtitle)}</p>
+        ${p.previewGif ? `
+        <div class="proj-preview-wrap js-preview-gif" data-proj="${esc(p.id)}" role="button" tabindex="0" aria-label="${esc(p.title)} — ${esc(p.previewLabel || "")}">
+          <img src="${esc(p.previewGif)}" alt="${esc(p.title)} dashboard preview" loading="lazy">
+          <span class="proj-preview-pill"><span class="proj-badge-dot"></span>${esc(p.previewLabel || "")}</span>
+          <span class="proj-preview-hint">${esc(c.projectsSection.expandHint || "")}</span>
+        </div>` : ""}
         <div class="proj-metrics-grid">
           ${p.heroStats
             .map(
@@ -377,6 +383,24 @@
 
     document.querySelectorAll(".js-open-case").forEach((btn) => {
       btn.addEventListener("click", () => openProjectModal(btn.getAttribute("data-proj")));
+    });
+
+    document.querySelectorAll(".js-preview-gif").forEach((box) => {
+      const openPreview = () => {
+        const p = c.projects.find((item) => item.id === box.getAttribute("data-proj"));
+        if (!p || !p.previewGif) return;
+        document.getElementById("lightbox-img").src = p.previewGif;
+        document.getElementById("lightbox-img").alt = p.title;
+        document.getElementById("lightbox-caption").textContent = `${p.title} — ${p.subtitle}`;
+        document.getElementById("lightbox").classList.add("open");
+      };
+      box.addEventListener("click", openPreview);
+      box.addEventListener("keydown", (ev) => {
+        if (ev.key === "Enter" || ev.key === " ") {
+          ev.preventDefault();
+          openPreview();
+        }
+      });
     });
 
     // Architecture
