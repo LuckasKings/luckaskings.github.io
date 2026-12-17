@@ -300,7 +300,14 @@
     document.getElementById("hero-role").textContent = c.hero.role;
     document.getElementById("hero-lead").textContent = c.hero.lead;
     document.getElementById("cta-primary").textContent = c.hero.ctaPrimary;
+    const cvUrl = currentLang === "en"
+      ? "./assets/Lucas_Reis_CV_English.pdf"
+      : "./assets/LucasReis_CV_PT.pdf";
     document.getElementById("cta-cv").textContent = c.hero.ctaSecondary;
+    document.getElementById("cta-cv").href = cvUrl;
+    document.getElementById("btn-download-cv").href = cvUrl;
+    document.getElementById("cta-cv").download = "";
+    document.getElementById("btn-download-cv").download = "";
     document.getElementById("cta-contact").textContent = c.hero.ctaContact;
     document.getElementById("motto-label").textContent = c.hero.mottoLabel + " //";
     document.getElementById("motto-text").textContent = c.hero.mottoText;
@@ -475,7 +482,7 @@
     document.getElementById("cv-title").textContent = c.cvSection.title;
     document.getElementById("cv-sub").textContent = c.cvSection.subtitle;
     document.getElementById("cv-avail").textContent = c.cvSection.availability;
-    document.getElementById("btn-print-cv").textContent = c.cvSection.printBtn;
+    document.getElementById("btn-download-cv").textContent = c.cvSection.printBtn;
 
     document.getElementById("contact-eyebrow").textContent = c.contactSection.eyebrow;
     document.getElementById("contact-title").textContent = c.contactSection.title;
@@ -573,8 +580,6 @@
     renderPage();
   });
 
-  document.getElementById("cta-cv").addEventListener("click", () => window.print());
-  document.getElementById("btn-print-cv").addEventListener("click", () => window.print());
   document.getElementById("btn-copy-email").addEventListener("click", copyEmail);
 
   document.getElementById("modal-close").addEventListener("click", closeModals);

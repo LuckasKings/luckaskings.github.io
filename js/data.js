@@ -29,12 +29,12 @@ window.PORTFOLIO_DATA = {
       sysRight: "ONLINE · PORTO ALEGRE, BR",
       whoami: "$ whoami",
       role: "Senior Data Analyst · Analytics Engineer · Health-Tech AI",
-      lead: "+8 years turning fragmented clinical, financial, and operational datasets into automated ETL pipelines, high-adoption Power BI ecosystems, and calibrated ML decision systems.",
+      lead: "+8 years working with clinical, financial, and operational data in ETL pipelines, Power BI dashboards, and ML systems.",
       ctaPrimary: "Explore Case Studies",
-      ctaSecondary: "Print / Save PDF CV",
-      ctaContact: "Direct Uplink",
-      mottoLabel: "CORE PRINCIPLE",
-      mottoText: "Data Exploration → Modeling & Automation → Actionable Clinical & Business Impact"
+      ctaSecondary: "Download CV",
+      ctaContact: "Contact",
+      mottoLabel: "FOCUS",
+      mottoText: "Data Analysis → Modeling → Automation"
     },
     kpis: [
       { value: "8+", numeric: 8, suffix: "+", label: "Years in Data & BI", sub: "Healthcare, Logistics & Finance", accent: "cyan" },
@@ -44,20 +44,20 @@ window.PORTFOLIO_DATA = {
     ],
     impactSection: {
       eyebrow: "~/impact_telemetry",
-      title: "Verified Impact & Core Capabilities",
-      subtitle: "Production metrics consolidated from clinical analytics, logistics optimization, and public health data engineering.",
-      matrixTitle: "CAPABILITY MATRIX // PRODUCTION READINESS",
+      title: "Impact & Competencies",
+      subtitle: "Metrics from clinical analytics, logistics, and public health data.",
+      matrixTitle: "COMPETENCIES",
       bars: [
         { name: "SQL, DuckDB & Dimensional Modeling", pct: 96, detail: "T-SQL, PostgreSQL, DuckDB OLAP cubes, query tuning (-70% latency)", accent: "cyan" },
         { name: "Python ETL, Pandas & Data Quality", pct: 94, detail: "Idempotent ingestion, deduplication, automated QA checks (-85% manual effort)", accent: "green" },
-        { name: "Power BI, DAX & Executive Storytelling", pct: 96, detail: "KPI ecosystems, board decks, clinical cockpits & self-service BI", accent: "amber" },
-        { name: "Clinical ML, Econometrics & MLOps", pct: 88, detail: "Calibrated LightGBM, Overlap Weights, Two-Part GLM, Champion/Challenger", accent: "magenta" }
+        { name: "Power BI, DAX & Data Storytelling", pct: 96, detail: "KPI dashboards, clinical views and self-service BI", accent: "amber" },
+        { name: "Clinical ML, Econometrics & MLOps", pct: 88, detail: "LightGBM, Overlap Weights, Two-Part GLM, Champion/Challenger", accent: "magenta" }
       ]
     },
     architectureSection: {
       eyebrow: "~/data_pipeline_pulse",
-      title: "End-to-End Execution Architecture",
-      subtitle: "Live clinical-grade telemetry mindset applied from raw ingestion to executive and bedside decisions.",
+      title: "Data Architecture",
+      subtitle: "From data ingestion to dashboards and decision systems.",
       waveLabel: "CLINICAL & CARDIOVASCULAR TELEMETRY STREAM // CONTINUOUS MLOPS",
       nodes: [
         { step: "01. INGEST", tools: "DataSUS FTP · SQL Server · APIs", desc: "Parallel idempotent extraction with natural-key deduplication & schema contracts.", accent: "cyan" },
@@ -68,9 +68,9 @@ window.PORTFOLIO_DATA = {
     },
     projectsSection: {
       eyebrow: "~/featured_case_studies",
-      title: "Flagship Data & Health-Tech AI Systems",
-      subtitle: "Click any case study to inspect the full architecture, verified model benchmarks, and 300-DPI scientific figures.",
-      inspectBtn: "Inspect Deep Case Study",
+      title: "Data & Health-Tech Projects",
+      subtitle: "Architecture, model benchmarks, and scientific figures.",
+      inspectBtn: "Open Case Study",
       liveBtn: "Live Streamlit App",
       repoBtn: "GitHub Repo",
       expandHint: "Click to expand",
@@ -102,7 +102,7 @@ window.PORTFOLIO_DATA = {
           { k: "888", v: "Hive ZSTD Partitions" },
           { k: "27 UFs", v: "National Coverage" }
         ],
-        summary: "End-to-end continuous Data Engineering and Clinical AI platform built over official Brazilian SUS hospitalization microdata (2024–2026), featuring an 11.81 MB DuckDB OLAP cube, ethical intake-only risk modeling, and automated biweekly Champion vs. Challenger MLOps.",
+        summary: "Data Engineering and Clinical AI platform built over Brazilian SUS hospitalization microdata (2024–2026), with an 11.81 MB DuckDB OLAP cube, intake-only risk modeling, and biweekly Champion vs. Challenger MLOps.",
         highlights: [
           "Solves two bedside challenges right at admission: flagging Long Length of Stay (15+ days) and prioritizing ICU monitoring via In-Hospital Mortality risk.",
           "Ethical decoupling & zero data leakage: race/ethnicity and admission month stay in Tab 1 for equity/seasonality auditing, while inference uses strictly 9 intake-known features.",
@@ -287,27 +287,27 @@ window.PORTFOLIO_DATA = {
     ],
     stackSection: {
       eyebrow: "~/tech_stack",
-      title: "Production Toolkit",
-      subtitle: "Battle-tested stack across SQL engines, Python pipelines, executive BI, and calibrated ML.",
+      title: "Toolkit",
+      subtitle: "SQL engines, Python pipelines, BI, and ML.",
       groups: [
         { category: "Languages & Query", accent: "cyan", items: ["Python", "SQL (T-SQL / DuckDB / PostgreSQL)", "R", "DAX", "Power Query (M)"] },
         { category: "Data Engineering & QA", accent: "green", items: ["Pandas", "Polars", "Apache Airflow", "Hive Parquet (ZSTD)", "Geopy / Geocoding", "ETL QA Contracts"] },
-        { category: "BI & Visualization", accent: "amber", items: ["Power BI", "Streamlit", "Plotly", "Matplotlib", "Excel (Advanced)", "Executive Storytelling"] },
+        { category: "BI & Visualization", accent: "amber", items: ["Power BI", "Streamlit", "Plotly", "Matplotlib", "Excel", "Data Storytelling"] },
         { category: "ML & Econometrics", accent: "magenta", items: ["LightGBM", "XGBoost", "Scikit-Learn", "Overlap Weights (ATO)", "Two-Part GLM", "Time-Series Forecast"] },
         { category: "Cloud & MLOps", accent: "cyan", items: ["Google Cloud (GCP)", "GitHub Actions", "Champion/Challenger", "Drift Monitoring", "Git"] }
       ]
     },
     cvSection: {
       eyebrow: "~/curriculum_vitae",
-      title: "Executive CV & Print Export",
-      subtitle: "Need a clean PDF copy for recruiters or ATS systems? Generate a formatted white-background resume in one click.",
-      printBtn: "Print / Save as PDF",
+      title: "Curriculum Vitae",
+      subtitle: "Download the CV in the selected language.",
+      printBtn: "Download CV",
       availability: "Porto Alegre, RS · Remote / Hybrid · CLT or Consulting · Portuguese (Native) & English (Fluent/Bilingual)"
     },
     contactSection: {
       eyebrow: "~/uplink",
-      title: "Let's Build High-Impact Data Systems",
-      subtitle: "Available for Senior Data Analyst, Analytics Engineer, BI Lead, and Health-Tech AI opportunities.",
+      title: "Contact",
+      subtitle: "Available for Senior Data Analyst, Analytics Engineer, BI, and Health-Tech opportunities.",
       copyEmail: "Copy Email",
       copiedToast: "Email copied to clipboard: llcreis@hotmail.com",
       cards: [
@@ -335,12 +335,12 @@ window.PORTFOLIO_DATA = {
       sysRight: "ONLINE · PORTO ALEGRE, RS",
       whoami: "$ whoami",
       role: "Analista de Dados Sênior · Analytics Engineer · IA em Saúde",
-      lead: "+8 anos transformando dados clínicos, financeiros e operacionais fragmentados em pipelines ETL automatizados, ecossistemas de Power BI e sistemas de decisão com Machine Learning calibrado.",
-      ctaPrimary: "Explorar Estudos de Caso",
-      ctaSecondary: "Imprimir / Salvar CV em PDF",
-      ctaContact: "Contato Direto",
-      mottoLabel: "MÉTODO DE ENTREGA",
-      mottoText: "Exploração de Dados → Modelagem & Automação → Impacto Clínico e de Negócio Acionável"
+      lead: "+8 anos trabalhando com dados clínicos, financeiros e operacionais em pipelines ETL, dashboards Power BI e sistemas de ML.",
+      ctaPrimary: "Ver Projetos",
+      ctaSecondary: "Baixar CV",
+      ctaContact: "Contato",
+      mottoLabel: "FOCO",
+      mottoText: "Análise de Dados → Modelagem → Automação"
     },
     kpis: [
       { value: "8+", numeric: 8, suffix: "+", label: "Anos em Dados & BI", sub: "Saúde, Logística & Finanças", accent: "cyan" },
@@ -350,20 +350,20 @@ window.PORTFOLIO_DATA = {
     ],
     impactSection: {
       eyebrow: "~/telemetria_de_impacto",
-      title: "Impacto Verificado & Competências Centrais",
-      subtitle: "Métricas reais consolidadas em analytics hospitalar, otimização logística e engenharia de dados públicos em saúde.",
-      matrixTitle: "MATRIZ DE COMPETÊNCIAS // PRONTIDÃO DE PRODUÇÃO",
+      title: "Impacto & Competências",
+      subtitle: "Métricas de analytics hospitalar, logística e dados públicos de saúde.",
+      matrixTitle: "COMPETÊNCIAS",
       bars: [
         { name: "SQL, DuckDB & Modelagem Dimensional", pct: 96, detail: "T-SQL, PostgreSQL, cubos OLAP DuckDB, tuning (-70% tempo de consulta)", accent: "cyan" },
         { name: "Python ETL, Pandas & Qualidade de Dados", pct: 94, detail: "Ingestão idempotente, deduplicação e checagens QA (-85% esforço manual)", accent: "green" },
-        { name: "Power BI, DAX & Storytelling Executivo", pct: 96, detail: "KPIs estratégicos, cockpits hospitalares e BI de autoatendimento", accent: "amber" },
-        { name: "ML Clínico, Econometria & MLOps", pct: 88, detail: "LightGBM calibrado, Overlap Weights, GLM Two-Part, Champion/Challenger", accent: "magenta" }
+        { name: "Power BI, DAX & Storytelling", pct: 96, detail: "Painéis de KPI, views clínicas e BI de autoatendimento", accent: "amber" },
+        { name: "ML Clínico, Econometria & MLOps", pct: 88, detail: "LightGBM, Overlap Weights, GLM Two-Part, Champion/Challenger", accent: "magenta" }
       ]
     },
     architectureSection: {
       eyebrow: "~/pulso_pipeline_dados",
-      title: "Arquitetura de Execução Ponta a Ponta",
-      subtitle: "Mentalidade de telemetria clínica contínua aplicada da ingestão bruta à decisão executiva e assistencial.",
+      title: "Arquitetura de Dados",
+      subtitle: "Da ingestão de dados aos dashboards e sistemas de decisão.",
       waveLabel: "FLUXO DE TELEMETRIA CLÍNICA & CARDIOVASCULAR NO SUS // MLOPS CONTÍNUO",
       nodes: [
         { step: "01. INGESTÃO", tools: "DataSUS FTP · SQL Server · APIs", desc: "Extração paralela idempotente com deduplicação por chave natural e contrato.", accent: "cyan" },
@@ -374,9 +374,9 @@ window.PORTFOLIO_DATA = {
     },
     projectsSection: {
       eyebrow: "~/estudos_de_caso",
-      title: "Projetos Robustos em Dados & IA em Saúde",
-      subtitle: "Clique em qualquer estudo de caso para inspecionar arquitetura, benchmarks reais de modelos e figuras científicas 300-DPI.",
-      inspectBtn: "Abrir Estudo de Caso",
+      title: "Projetos em Dados & IA em Saúde",
+      subtitle: "Arquitetura, benchmarks de modelos e figuras científicas.",
+      inspectBtn: "Abrir Projeto",
       liveBtn: "App Streamlit ao Vivo",
       repoBtn: "Repositório GitHub",
       expandHint: "Clique para ampliar",
@@ -408,7 +408,7 @@ window.PORTFOLIO_DATA = {
           { k: "888", v: "Partições Hive ZSTD" },
           { k: "27 UFs", v: "Cobertura Nacional" }
         ],
-        summary: "Plataforma contínua ponta a ponta de Engenharia de Dados e IA Clínica sobre todos os microdados públicos do SIH/SUS (2024–2026), com cubo OLAP DuckDB de 11,81 MB, modelagem ética apenas com variáveis da admissão e governança MLOps quinzenal Champion vs. Challenger.",
+        summary: "Plataforma de Engenharia de Dados e IA Clínica sobre microdados do SIH/SUS (2024–2026), com cubo OLAP DuckDB de 11,81 MB, modelagem com variáveis da admissão e MLOps quinzenal Champion vs. Challenger.",
         highlights: [
           "Ataca dois gargalos críticos na admissão hospitalar: sinalização de Longa Permanência (15+ dias) para desospitalização precoce e risco de Óbito Intra-hospitalar para priorização de UTI.",
           "Desacoplamento ético e zero vazamento: raça/cor e mês permanecem na Aba 1 para auditoria de equidade, enquanto a inferência usa estritamente 9 variáveis conhecidas na entrada.",
@@ -593,27 +593,27 @@ window.PORTFOLIO_DATA = {
     ],
     stackSection: {
       eyebrow: "~/stack_tecnologica",
-      title: "Stack de Produção",
-      subtitle: "Conjunto consolidado em bancos SQL, pipelines Python, BI executivo e Machine Learning calibrado.",
+      title: "Tecnologias",
+      subtitle: "Bancos SQL, pipelines Python, BI e Machine Learning.",
       groups: [
         { category: "Linguagens & Consulta", accent: "cyan", items: ["Python", "SQL (T-SQL / DuckDB / PostgreSQL)", "R", "DAX", "Power Query (M)"] },
         { category: "Engenharia & Qualidade", accent: "green", items: ["Pandas", "Polars", "Apache Airflow", "Hive Parquet (ZSTD)", "Geopy / Geocoding", "Contratos de QA"] },
-        { category: "BI & Visualização", accent: "amber", items: ["Power BI", "Streamlit", "Plotly", "Matplotlib", "Excel Avançado", "Storytelling Executivo"] },
+        { category: "BI & Visualização", accent: "amber", items: ["Power BI", "Streamlit", "Plotly", "Matplotlib", "Excel", "Storytelling"] },
         { category: "ML & Econometria", accent: "magenta", items: ["LightGBM", "XGBoost", "Scikit-Learn", "Overlap Weights (ATO)", "GLM Two-Part", "Séries Temporais"] },
         { category: "Cloud & MLOps", accent: "cyan", items: ["Google Cloud (GCP)", "GitHub Actions", "Champion/Challenger", "Monitor de Drift", "Git"] }
       ]
     },
     cvSection: {
       eyebrow: "~/curriculum_vitae",
-      title: "Currículo Executivo & Exportação PDF",
-      subtitle: "Precisa de uma cópia limpa para recrutadores ou sistemas ATS? Gere a versão formatada em fundo branco com um clique.",
-      printBtn: "Imprimir / Salvar CV em PDF",
+      title: "Currículo",
+      subtitle: "Baixe o currículo no idioma selecionado.",
+      printBtn: "Baixar CV",
       availability: "Porto Alegre, RS · Remoto / Híbrido · CLT ou Consultoria · Português (Nativo) e Inglês (Avançado/Bilíngue)"
     },
     contactSection: {
       eyebrow: "~/contato_direto",
-      title: "Vamos Construir Sistemas de Dados de Alto Impacto",
-      subtitle: "Disponível para atuação como Analista de Dados Sênior, Analytics Engineer, Especialista de BI ou IA Aplicada à Saúde.",
+      title: "Contato",
+      subtitle: "Disponível para vagas de Analista de Dados Sênior, Analytics Engineer, BI e Saúde Digital.",
       copyEmail: "Copiar E-mail",
       copiedToast: "E-mail copiado: llcreis@hotmail.com",
       cards: [
